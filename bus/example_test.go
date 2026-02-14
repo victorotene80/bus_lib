@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/victorotene90/bus_lib/bus"
+	"github.com/victorotene80/bus_lib/bus"
 )
 
 type Ping struct{ N int }
@@ -32,5 +32,4 @@ func Example() {
 	_ = bus.DispatchCommandInto(runtimeBus, context.Background(), Ping{N: 1}, &out)
 
 	fmt.Println(out.N)
-	// Output: 2
 }

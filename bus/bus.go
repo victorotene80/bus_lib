@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"reflect"
 
-	"github.com/victorotene90/bus_lib/message"
+	"github.com/victorotene80/bus_lib/message"
 )
 
 type Bus struct {

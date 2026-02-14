@@ -15,4 +15,4 @@ This library provides the bus infrastructure only.
 ## Install
 
 ```bash
-go get github.com/victorotene90/bus_lib
+go get github.com/victorotene80/bus_lib
